@@ -1,0 +1,5 @@
+backend/node_modules/
+backend/dist/
+hireswift_frontend/node_modules/
+backend/.env
+backend/src/config/config.ts
